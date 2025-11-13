@@ -5,7 +5,9 @@ const modal = document.querySelector('.modal')
 
 // Создаем и добавляем крестик
 const closeButton = document.createElement('button')
+
 closeButton.innerHTML = '×'
+closeButton.type = 'button'
 closeButton.style.cssText = `
   position: absolute;
   top: 10px;
@@ -23,7 +25,7 @@ closeButton.style.cssText = `
   `
 
 modal.querySelector('.modal__inner').style.position = 'relative'
-modal.querySelector('.modal__inner').appendChild(closeButton)
+modal.querySelector('.modal__inner').append(closeButton)
 
 // Открытие модального окна на кнопку "Оставить заявку"
 modalBtn.addEventListener('click', () => {

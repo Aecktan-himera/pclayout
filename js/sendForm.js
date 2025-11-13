@@ -3,6 +3,13 @@ const sendForm = () => {
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
+
+    // Проверяем, была ли отправка вызвана крестиком
+    const submitter = event.submitter;
+    if (submitter && submitter.type === 'button') {
+      return; // Прерываем выполнение если это крестик
+    }
+
     // Создаем FormData из формы
     const formData = new FormData(form);
     const sendObj = Object.fromEntries(formData.entries());
