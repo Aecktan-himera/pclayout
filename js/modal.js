@@ -1,3 +1,4 @@
+const modal = () => {
 const modalBtn = document.querySelector('.modal__button')
 const courseBtn = document.querySelector('.course__button')
 const modal = document.querySelector('.modal')
@@ -45,3 +46,7 @@ modal.addEventListener('click', (event) => {
 closeButton.addEventListener('click', () => {
     modal.style.display = ''
 })
+
+}
+
+modal();

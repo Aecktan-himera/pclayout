@@ -1,3 +1,4 @@
+const timer = () => {
 const daysBlock = document.querySelector(".timer__days");
 const hoursBlock = document.querySelector(".timer__hours");
 const minutesBlock = document.querySelector(".timer__minutes");
@@ -59,3 +60,7 @@ const updateTimer = () => {
 
 updateTimer();
 interval = setInterval(updateTimer, 500);
+
+}
+
+timer();
